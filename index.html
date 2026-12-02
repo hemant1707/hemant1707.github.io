@@ -207,7 +207,7 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:24px 0 40px}
 
 <section class="band" id="tools"><div class="wrap">
   <h2 class="rv">Tools I've built</h2>
-  <p class="rv" style="color:var(--mute);max-width:64ch;margin:-12px 0 28px">Side projects that fix problems from my own daily work — desktop apps and developer CLIs.</p>
+  <p class="rv" style="color:var(--mute);max-width:64ch;margin:-12px 0 28px">Side projects that fix problems from my own daily work — a desktop app and a developer CLI.</p>
   <div class="repos" id="toolcards"></div>
 </div></section>
 
@@ -262,7 +262,6 @@ const projects=[
 document.getElementById('projlist').innerHTML=projects.map((p,i)=>`<article class="proj ${i%2?'r':''}"><div class="txt rv"><div class="kick">${p.k}</div><h3>${p.t}</h3><div class="blurb">${p.d}</div><div class="stack">${p.s.map(x=>`<span>${x}</span>`).join('')}</div></div><div class="shot rv">${mock(p.c,p.m)}</div></article>`).join('');
 const repos=[['Movie','Movie list website.','JavaScript'],['Notes','Local notes app with pin / unpin and archive.','JavaScript'],['LoginModule','Login module experiment.','JavaScript']];
 const tools=[
- {n:'sagit',b:'In progress',d:'Personal TortoiseGit-style Git desktop app for Windows: every repo in one dashboard, with safe switch / pull / merge / commit / push.',f:['Line-ending-only changes detected and safely forced, with a backup branch + Undo','3-way resolve screen for real conflicts; stale index.lock cleanup','Commit template "Bug-XXXXX - title" that always pulls first'],t:'Electron · React 18 · Vite · Node'},
  {n:'System Cleaner',d:'Cross-platform desktop app (Windows, macOS, Linux) that cleans junk on a schedule, finds what slows the machine and installs app updates.',f:['Temp/cache/old-download cleanup held 3 days for undo','Busiest apps by CPU/RAM, disk hogs, old node_modules, startup apps','winget / Homebrew updates; Task Scheduler, launchd or cron scheduling'],t:'Python · Tkinter · single-file .exe'},
  {n:'buildq',d:'Build queue CLI that stops parallel phone, tablet and desktop builds from freezing the PC — builds run one at a time at low CPU priority.',f:['File-based lock that frees itself if a session dies','status shows each target\'s last build: time, result, git HEAD','Works with any command: npm run build, sencha app build…'],t:'Node.js CLI'}];
 document.getElementById('toolcards').innerHTML=tools.map(x=>`<div class="repo tool rv"><h3>${x.n}${x.b?`<span class="badge">${x.b}</span>`:''}</h3><p>${x.d}</p><ul>${x.f.map(i=>`<li>${i}</li>`).join('')}</ul><small>${x.t}</small></div>`).join('');
