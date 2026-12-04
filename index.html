@@ -138,7 +138,7 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:24px 0 40px}
     <div class="tag">Hello! I'm <b>Hemant Prajapati</b><br>Hyderabad, India</div>
   </div>
   <h1 class="big rv">Turning legacy UIs into <span>modern React</span>, screen by screen.</h1>
-  <div class="role rv">I'm a <span id="typed">Senior Frontend Engineer</span><span class="caret" aria-hidden="true"></span></div>
+  <div class="role rv">I'm a <span id="typed">Senior Software Engineer</span><span class="caret" aria-hidden="true"></span></div>
   <p class="sub rv">Currently Senior Software Engineer at <b>Inquest Technology (Smartapp.com)</b></p>
   <p class="lead rv">9+ years building enterprise web apps in JavaScript, TypeScript, React and ExtJS. I'm leading the move of a construction-management SaaS used by 3,000+ companies from ExtJS to React — reusable components, Redux Toolkit state, and pixel-level parity across desktop, tablet, phone and board views.</p>
   <div class="cta rv">
@@ -227,7 +227,7 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:24px 0 40px}
 
 <section class="band contact" id="contact"><div class="wrap">
   <h2 class="rv">Let's build something great.</h2>
-  <p class="rv">Open to Senior / Lead Frontend and UI Architecture roles — React, TypeScript, large-scale migrations and design systems.</p>
+  <p class="rv">Open to Senior Software Engineer roles — React, TypeScript, large-scale migrations, design systems and AI-assisted development.</p>
   <div class="cta rv">
     <a class="btn p" href="mailto:hmt.1707@gmail.com">Email me</a>
     <a class="btn" href="https://www.linkedin.com/in/hemant-prajapati">LinkedIn</a>
@@ -239,7 +239,7 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:24px 0 40px}
 
 <script>
 {
-const skills=[['React.js',1],['TypeScript',1],['JavaScript (ES6+)',1],['Redux Toolkit',1],['React Hooks',0],['Context API',0],['Redux Thunk',0],['HTML5',0],['CSS3',0],['ExtJS 4/6/7',1],['Sencha Touch',0],['REST APIs',0],['i18n',0],['Feature flags',0],['Stripe payments',0],['Performance',0],['Claude Code',1],['AI-assisted code review',0],['Java',0],['SQL / MySQL',0],['Git',0],['Docker Hub',0]];
+const skills=[['React.js',1],['TypeScript',1],['JavaScript (ES6+)',1],['Redux Toolkit',1],['React Hooks',0],['Context API',0],['Redux Thunk',0],['HTML5',0],['CSS3',0],['SCSS',0],['Material UI (MUI)',0],['AG Grid',0],['Vite',0],['Node.js',0],['Express',0],['ExtJS 4/6/7',1],['Sencha Touch',0],['REST APIs',0],['i18n',0],['Feature flags',0],['Stripe payments',0],['Performance',0],['Claude Code',1],['AI-assisted code review',0],['SQL / MySQL',0],['Git',0],['Docker Hub',0]];
 document.getElementById('chips').innerHTML=skills.map(([s,k])=>`<span class="${k?'k':''}">${s}</span>`).join('');
 const sats=['React','TS','Redux','ExtJS','JS','AI','CSS','i18n'];
 const sg=document.getElementById('sats');
@@ -268,7 +268,7 @@ document.getElementById('toolcards').innerHTML=tools.map(x=>`<div class="repo to
 const gh='<svg width="18" height="18" viewBox="0 0 16 16" fill="#c4b5fd" aria-hidden="true"><path d="M8 0C3.6 0 0 3.6 0 8c0 3.5 2.3 6.5 5.5 7.6.4.1.5-.2.5-.4v-1.5c-2.2.5-2.7-1-2.7-1-.4-.9-.9-1.2-.9-1.2-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.3 1.9.9 2.4.7.1-.5.3-.9.5-1.1-1.8-.2-3.6-.9-3.6-4 0-.9.3-1.6.8-2.1-.1-.2-.4-1 .1-2.1 0 0 .7-.2 2.2.8.6-.2 1.3-.3 2-.3s1.4.1 2 .3c1.5-1 2.2-.8 2.2-.8.4 1.1.2 1.9.1 2.1.5.6.8 1.3.8 2.1 0 3.1-1.9 3.7-3.6 3.9.3.3.6.8.6 1.5v2.2c0 .2.1.5.6.4C13.7 14.5 16 11.5 16 8c0-4.4-3.6-8-8-8z"/></svg>';
 document.getElementById('repos').innerHTML=repos.map(([n,d,l])=>`<a class="repo rv" href="https://github.com/hemant1707/${n}"><h3>${gh}${n}</h3><p>${d}</p><small>● ${l}</small></a>`).join('');
 // typed role
-const roles=['Senior Frontend Engineer','React + TypeScript Engineer','UI Architect','Legacy-to-React Specialist'],el=document.getElementById('typed');
+const roles=['Senior Software Engineer','React + TypeScript Engineer','UI Architect','Legacy-to-React Specialist'],el=document.getElementById('typed');
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches){let r=0,c=roles[0].length,del=true;const tick=()=>{const w=roles[r];c+=del?-1:1;el.textContent=w.slice(0,c);let t=del?40:80;if(!del&&c===w.length){del=true;t=1800}else if(del&&c===0){del=false;r=(r+1)%roles.length;t=300}setTimeout(tick,t)};setTimeout(tick,2200)}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(n=>io.observe(n));
